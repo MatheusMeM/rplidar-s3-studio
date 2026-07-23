@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# gravações de sessão (a de exemplo é versionada explicitamente)
+capturas/*.jsonl
+!capturas/exemplo_ultradense.jsonl
+
+# exports do visualizador
+*.webm
+*.png
+!docs/img/*.png
+
+# SDK da Slamtec e documentos proprietários: baixe da fonte, não redistribua
+rplidar_sdk*/
+docs-oficiais/
+*.pdf
